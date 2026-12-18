@@ -1,0 +1,104 @@
+{
+  "model": "gemma3:4b-it-qat",
+  "options": {
+    "num_ctx": 2048,
+    "temperature": 0.0,
+    "seed": 42,
+    "num_predict": 24,
+    "top_k": 64,
+    "top_p": 0.95
+  },
+  "prompt": "Answer the question using only these independent extracts.\nReturn only the single word requested. If absent, return UNKNOWN.\n\n{context}\n\nQuestion: {question}",
+  "trials": [
+    {
+      "line": 1,
+      "question": "Who composed the music Dorian is looking at?",
+      "expected": "schumann",
+      "position": "start",
+      "offset": 30,
+      "prompt_tokens": 1736,
+      "reply": "Schumann",
+      "exact": true
+    },
+    {
+      "line": 1,
+      "question": "Who composed the music Dorian is looking at?",
+      "expected": "schumann",
+      "position": "middle",
+      "offset": 869,
+      "prompt_tokens": 1736,
+      "reply": "Schumann",
+      "exact": true
+    },
+    {
+      "line": 1,
+      "question": "Who composed the music Dorian is looking at?",
+      "expected": "schumann",
+      "position": "end",
+      "offset": 1660,
+      "prompt_tokens": 1736,
+      "reply": "Schumann",
+      "exact": true
+    },
+    {
+      "line": 75,
+      "question": "What type of blossoms does Dorian bury his face in?",
+      "expected": "lilac",
+      "position": "start",
+      "offset": 19,
+      "prompt_tokens": 1761,
+      "reply": "lilac",
+      "exact": true
+    },
+    {
+      "line": 75,
+      "question": "What type of blossoms does Dorian bury his face in?",
+      "expected": "lilac",
+      "position": "middle",
+      "offset": 858,
+      "prompt_tokens": 1761,
+      "reply": "lilac-blossoms",
+      "exact": false
+    },
+    {
+      "line": 75,
+      "question": "What type of blossoms does Dorian bury his face in?",
+      "expected": "lilac",
+      "position": "end",
+      "offset": 1649,
+      "prompt_tokens": 1761,
+      "reply": "lilac-blossoms",
+      "exact": false
+    },
+    {
+      "line": 115,
+      "question": "What exact colour are the letters of the painter's signature?",
+      "expected": "vermilion",
+      "position": "start",
+      "offset": 65,
+      "prompt_tokens": 1757,
+      "reply": "Vermilion",
+      "exact": true
+    },
+    {
+      "line": 115,
+      "question": "What exact colour are the letters of the painter's signature?",
+      "expected": "vermilion",
+      "position": "middle",
+      "offset": 904,
+      "prompt_tokens": 1757,
+      "reply": "Long vermilion",
+      "exact": false
+    },
+    {
+      "line": 115,
+      "question": "What exact colour are the letters of the painter's signature?",
+      "expected": "vermilion",
+      "position": "end",
+      "offset": 1695,
+      "prompt_tokens": 1757,
+      "reply": "Long vermilion letters",
+      "exact": false
+    }
+  ]
+}

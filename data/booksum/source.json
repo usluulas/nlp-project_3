@@ -1,0 +1,10 @@
+{
+  "book_id": "The Picture of Dorian Gray.chapter 2",
+  "bid": "174",
+  "chapter_path": "all_chapterized_books/174-chapters/02.txt",
+  "source": "sparknotes",
+  "summary_url": "https://web.archive.org/web/20210228142327/https://www.sparknotes.com/lit/doriangray/section1/",
+  "dataset": "https://huggingface.co/datasets/kmfoda/booksum/resolve/main/test.csv",
+  "split": "test",
+  "sha256": "814a6e045d56c8c2f7b539060d809589eba2075a01e0c3c74d94c669089d6728"
+}

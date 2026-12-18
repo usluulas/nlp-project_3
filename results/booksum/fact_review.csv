@@ -1,0 +1,13 @@
+region,source_line,first_token,fact,baseline,map_512,final_512,map_1024,final_1024,notes_512,notes_1024
+start,1,1,Dorian wants Schumann's music,C,C,C,C,C,1,1
+start,25,650,Dorian asks Lord Henry to stay,C,C,X,C,C,3,1
+start,43,1194,Lord Henry calls all influence immoral,C,O,O,O,O,-,-
+start,53,1850,Dorian asks for silence,U,C,C,O,O,5,-
+middle,75,2624,Dorian encounters lilacs in the garden,U,C,C,O,O,7,-
+middle,95,3169,Lord Henry warns Dorian his beauty will fade,U,C,C,C,C,8-9,4
+middle,97,3899,Dorian watches a bee,U,C,C,C,O,10,4
+middle,115,4399,Hallward signs the finished portrait,U,C,C,C,C,11,5
+end,145,5072,Dorian wishes the portrait would age in his place,U,C,C,O,O,13,-
+end,177,5875,Dorian stops Basil from destroying the painting,U,C,X,O,O,14,-
+end,199,6403,Lord Henry proposes a theatre outing,U,C,C,C,O,15,7
+end,271,7194,Basil is the one distressed after the departure,U,X,X,C,C,17,8

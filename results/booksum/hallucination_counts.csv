@@ -1,0 +1,4 @@
+method,sentences,supported,contradicted,unsupported,origin_baseline,origin_map,origin_reduce,origin_mixed
+baseline,15,8,4,3,7,0,0,0
+512,19,5,12,2,0,8,3,3
+1024,14,6,4,4,0,4,3,1

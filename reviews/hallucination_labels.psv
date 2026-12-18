@@ -1,0 +1,49 @@
+method|sentence|label|origin|lines|notes|rationale
+baseline|1|supported|-|1 17 21|-|Dorian is at the piano and Henry notices his looks.
+baseline|2|contradicted|baseline|1 3 5|-|Basil makes the loan depend on how Dorian poses. Dorian's dislike of a life-sized portrait is a separate complaint.
+baseline|3|supported|-|1 5 7 17|-|Henry enters with Basil and admires Dorian's appearance.
+baseline|4|contradicted|baseline|9 11 13|-|Dorian himself reveals the missed engagement. Henry mentions his aunt but does not reveal the incident.
+baseline|5|supported|-|17 19|-|Henry remarks on Dorian's charm and philanthropy.
+baseline|6|unsupported|baseline|5 21|-|Basil looks worried but the narrator does not say he is noting Dorian's petulance.
+baseline|7|contradicted|baseline|33 35|-|Basil explains the boredom of his sitters. He does not say he personally needs company.
+baseline|8|supported|-|25 33|-|Dorian asks Henry to stay and explain his remark about philanthropy.
+baseline|9|contradicted|baseline|31 37 39|-|Henry has the Orleans appointment. The painter brushes aside the difficulty.
+baseline|10|supported|-|43 47|-|Henry describes influence as immoral and a loss of independent thought.
+baseline|11|supported|-|41 43 45|-|Dorian asks Henry why.
+baseline|12|unsupported|baseline|29 35 39 41 43 47|-|The summary implies a later insistence after the discussion of influence. Basil has already agreed to Henry staying before that discussion.
+baseline|13|supported|-|41|-|Dorian steps up, poses and shows an interest in Henry.
+baseline|14|supported|-|41 43 47|-|Dorian asks about bad influence and Henry discusses self-development.
+baseline|15|unsupported|baseline|41 47|-|The prefix stops mid-speech. The closing tension and personality contrast are interpretation.
+512|1|supported|-|1 5|1|Dorian asks for music and blushes when he notices Henry.
+512|2|contradicted|map|9 11 13|1|Henry offers to reconcile Dorian with Henry's own aunt. Note 1 assigns both the offer and the family link incorrectly.
+512|3|contradicted|reduce|21 25 31 33 35|2 3|Note 3 has Dorian insisting Henry stay. The final text gives the insistence to Henry.
+512|4|unsupported|map|39 41 43|3|Dorian asks a question. The deliberate disruption attributed in note 3 is speculative.
+512|5|contradicted|mixed|21 35 49 67 269|4 17|Note 4 misstates the painter's awareness. Note 17 mislabels the painter Harry. Reduce combines these in an earlier scene. Basil notices the new expression.
+512|6|supported|-|51 53|5|Henry advocates living fully and Dorian asks for silence.
+512|7|contradicted|map|51 55 61|6|Henry observes the effect of his own words. Note 6 credits Basil.
+512|8|supported|-|61 67|6|Henry watches Dorian while Basil concentrates on the painting.
+512|9|contradicted|mixed|65 67 71 73|7 17|Note 7 distinguishes the painter from Harry. Reduce transfers the Harry identity error from note 17 to this scene.
+512|10|unsupported|map|65 71 75 77|7|Dorian already wants to go outside. Note 7 asserts a causal link between the scent and recoil which the text does not establish.
+512|11|contradicted|map|79 81 83 95|8|The man Dorian is drawn to in the garden is Henry. Note 8 identifies him as Basil.
+512|12|contradicted|reduce|97 99 111 113 115|10 11|The bee is in the garden before Dorian resumes posing. Reduce makes the observation simultaneous with signing in the studio.
+512|13|supported|-|129 131|12|The portrait prompts a painful awareness of beauty.
+512|14|contradicted|reduce|119 125 133 135|11 12|Hallward praises the sitting and asks about the painting. Henry praises the painting. The notes distinguish these actions.
+512|15|supported|-|145 151 155 157|13|Dorian wishes to exchange fates and Basil responds to his threat.
+512|16|contradicted|mixed|159 173 175 177|14|Note 14 wrongly says Dorian demanded destruction but correctly says he stopped Hallward. Reduce reverses who prevented the damage.
+512|17|contradicted|map|181 183 185 189|15|Basil rings for tea and says the portrait belongs to Dorian. Note 15 gives the tea proposal to Henry.
+512|18|contradicted|map|211 219 233 239 247|16|Dorian eagerly volunteers to attend. Later hesitation concerns declining Basil's invitation. Note 16 calls his agreement reluctant.
+512|19|contradicted|map|251 269 271|17|Henry and Dorian leave. Basil is the painter left on the sofa. Note 17 incorrectly has Basil leaving and calls the painter Harry.
+1024|1|unsupported|reduce|1 5 9|1|Note 1 mentions a request for music. Seeking solace is an added motive.
+1024|2|supported|-|21 25 33 39|1 2|Basil asks Henry to leave and Dorian wants him to stay.
+1024|3|unsupported|reduce|39 49|2|The painter directs the pose. Manipulating Dorian's demeanor goes beyond the note and the source.
+1024|4|supported|-|51 55 61|3|Dorian experiences the effect of Henry's speech.
+1024|5|contradicted|map|65 71 73|3|Dorian asks to leave the studio and Henry requests iced drinks. Note 3 assigns both initiatives to Hallward.
+1024|6|supported|-|61 75 79|3|Henry watches Dorian and later touches his shoulder and discusses the senses.
+1024|7|supported|-|91 95|4|Henry warns that beauty fades.
+1024|8|supported|-|85 95 97|4|Dorian initially laughs and then listens intently.
+1024|9|contradicted|reduce|99 101 103 105 107|5|The painter calls the two men inside. Note 5 refers to Dorian and Henry smiling. Reduce substitutes Basil for Dorian.
+1024|10|contradicted|map|111 113 115 119 129|5|Dorian resumes posing before the portrait is complete. His captivated reaction comes after he sees the finished work. Note 5 moves it earlier.
+1024|11|supported|-|129 131|5|Dorian recognizes his beauty and fears its loss.
+1024|12|contradicted|map|145 159 173 177 181|6|Basil threatens destruction. Dorian wants the image to age and protects it. Note 6 attributes destructive intent to Dorian.
+1024|13|unsupported|map|155 157 159 173 177|6|The object of dissuasion is ambiguous. The preceding claim suggests destruction of the picture. Basil actually responds to a suicide threat.
+1024|14|unsupported|mixed|185 187 199 233 239 251 269 271|7 8|Note 7 calls the departure abrupt. Reduce connects it directly to a heated argument. Tea, theatre plans and farewells intervene.

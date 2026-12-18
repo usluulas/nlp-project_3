@@ -1,0 +1,205 @@
+{
+  "model": "gemma3:4b-it-qat",
+  "options": {
+    "num_ctx": 2048,
+    "temperature": 0.0,
+    "seed": 42,
+    "num_predict": 160,
+    "top_k": 64,
+    "top_p": 0.95
+  },
+  "prompt_template": "Write a concise factual plot summary of this excerpt in English.\nUse two short sentences, at most 50 words. Output only the summary.\nFocus on the main change in the scene and how the characters respond.\nCheck who performs each action against the narrator's exact wording.\nKeep role labels such as \"the speaker\" or \"the painter\" when names are uncertain.\nDistinguish requests, wishes and threats from actions that actually happen.\nIf someone intervenes, say who stops whom. If this is a speech, state its main idea.\nUse only this excerpt. Do not infer motives, later events or identities.\n\nPassage:\n{text}",
+  "chunk_size": 512,
+  "seconds": 8.762,
+  "combined_tokens": 798,
+  "summaries": [
+    {
+      "id": 1,
+      "source_tokens": 428,
+      "summary": "Dorian initially demands Schumann’s music, becoming petulant and embarrassed when Basil reveals Lord Henry’s presence. Basil then intervenes, promising to smooth things over with Dorian’s aunt, and dismisses the audience’s reaction as unimportant.",
+      "summary_tokens": 50,
+      "prompt_tokens": 573,
+      "generated_tokens": 51,
+      "stop_reason": "stop",
+      "seconds": 0.553,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 2,
+      "source_tokens": 472,
+      "summary": "Lord Henry dismisses Basil Hallward’s concern about Dorian Gray’s potential philanthropy, prompting Dorian to request an explanation.  Hallward reluctantly allows Lord Henry to leave, acknowledging Dorian’s influence and desire for conversation.",
+      "summary_tokens": 45,
+      "prompt_tokens": 617,
+      "generated_tokens": 46,
+      "stop_reason": "stop",
+      "seconds": 0.517,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 3,
+      "source_tokens": 327,
+      "summary": "Dorian demands Lord Henry stay, prompting Basil and Hallward to agree, despite concerns about their sitters. Dorian then deliberately disrupts Lord Henry’s conversation, showcasing a marked change in his behavior and a deliberate contrast with Basil.",
+      "summary_tokens": 46,
+      "prompt_tokens": 472,
+      "generated_tokens": 47,
+      "stop_reason": "stop",
+      "seconds": 0.498,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 4,
+      "source_tokens": 261,
+      "summary": "The painter instructs Dorian to turn his head, prompting a new, unsettling expression to appear on his face. The painter, absorbed in his work, is unaware of the significant change he has initiated in Dorian.",
+      "summary_tokens": 41,
+      "prompt_tokens": 406,
+      "generated_tokens": 42,
+      "stop_reason": "stop",
+      "seconds": 0.446,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 5,
+      "source_tokens": 420,
+      "summary": "Lord Henry urges Dorian Gray to embrace life fully, believing it would bring joy and a return to a more vibrant ideal. Dorian, overwhelmed by the suggestion, pleads for silence and a chance to avoid disturbing his thoughts.",
+      "summary_tokens": 43,
+      "prompt_tokens": 565,
+      "generated_tokens": 44,
+      "stop_reason": "stop",
+      "seconds": 0.485,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 6,
+      "source_tokens": 445,
+      "summary": "Dorian Gray experienced a profound shift in perception after Basil’s words, leading to a heightened awareness of life’s intensity. Lord Henry observed Dorian’s reaction with fascination, while Hallward continued painting, seemingly oblivious to the change.",
+      "summary_tokens": 48,
+      "prompt_tokens": 590,
+      "generated_tokens": 49,
+      "stop_reason": "stop",
+      "seconds": 0.531,
+      "load_seconds": 0.003
+    },
+    {
+      "id": 7,
+      "source_tokens": 489,
+      "summary": "The painter, initially pleased with Dorian’s stillness, expresses concern about Harry’s influence. Lord Henry then invites Dorian to the garden, where he finds Dorian overwhelmed by the scent of lilac, causing him to recoil in fear.",
+      "summary_tokens": 46,
+      "prompt_tokens": 634,
+      "generated_tokens": 47,
+      "stop_reason": "stop",
+      "seconds": 0.538,
+      "load_seconds": 0.003
+    },
+    {
+      "id": 8,
+      "source_tokens": 511,
+      "summary": "Dorian Gray initially felt fascinated by Basil Hallward, but Lord Henry warns him about the consequences of aging and losing his beauty. Lord Henry insists Dorian’s youth is invaluable, predicting he will eventually regret its loss.",
+      "summary_tokens": 44,
+      "prompt_tokens": 656,
+      "generated_tokens": 45,
+      "stop_reason": "stop",
+      "seconds": 0.517,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 9,
+      "source_tokens": 495,
+      "summary": "The speaker urges Mr. Gray to embrace life fully, warning him of the swift passage of time and the loss of youth and beauty. He expresses concern that Gray is unaware of his potential and encourages him to pursue new experiences before his time runs out.",
+      "summary_tokens": 50,
+      "prompt_tokens": 640,
+      "generated_tokens": 51,
+      "stop_reason": "stop",
+      "seconds": 0.555,
+      "load_seconds": 0.003
+    },
+    {
+      "id": 10,
+      "source_tokens": 465,
+      "summary": "Dorian Gray, captivated by the speaker’s words, observed a bee’s behavior, seeking distraction from his anxieties. The painter then invited them into the studio, prompting a shared smile and a new, fleeting friendship initiated by Dorian’s bold suggestion.",
+      "summary_tokens": 52,
+      "prompt_tokens": 610,
+      "generated_tokens": 53,
+      "stop_reason": "stop",
+      "seconds": 0.561,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 11,
+      "source_tokens": 304,
+      "summary": "Hallward finished painting his portrait of Dorian Gray and signed it, causing Dorian to awaken and question its completion. Lord Henry praised the portrait, inviting Dorian to view himself, while Hallward expressed his gratitude for Dorian’s cooperation.",
+      "summary_tokens": 46,
+      "prompt_tokens": 449,
+      "generated_tokens": 47,
+      "stop_reason": "stop",
+      "seconds": 0.488,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 12,
+      "source_tokens": 454,
+      "summary": "Dorian experiences a sudden, overwhelming realization of his beauty after seeing his portrait, causing him to react with pain and tears. Hallward’s questioning and Lord Henry’s enthusiastic praise highlight Dorian’s stunned and unsettled response to this newfound awareness.",
+      "summary_tokens": 50,
+      "prompt_tokens": 599,
+      "generated_tokens": 51,
+      "stop_reason": "stop",
+      "seconds": 0.541,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 13,
+      "source_tokens": 417,
+      "summary": "Dorian Gray expresses a desperate desire to trade his aging with his portrait, leading to a harsh exchange with Hallward. The painter, shocked by Dorian’s anger and threat of suicide, attempts to dissuade him from his destructive thoughts.",
+      "summary_tokens": 48,
+      "prompt_tokens": 562,
+      "generated_tokens": 49,
+      "stop_reason": "stop",
+      "seconds": 0.541,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 14,
+      "source_tokens": 503,
+      "summary": "Dorian Gray, consumed by jealousy and despair over the portrait, demanded its destruction from the painter, Hallward. Hallward, initially resistant, was ultimately stopped by Dorian’s desperate plea, preventing him from harming the artwork.",
+      "summary_tokens": 46,
+      "prompt_tokens": 648,
+      "generated_tokens": 47,
+      "stop_reason": "stop",
+      "seconds": 0.526,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 15,
+      "source_tokens": 505,
+      "summary": "Lord Henry attempts to dismiss Dorian’s objections to the painting and insists on tea, while Basil expresses his desire to keep the artwork. Dorian then pours tea, and Lord Henry proposes a theatrical outing, offering a fabricated excuse for his absence.",
+      "summary_tokens": 48,
+      "prompt_tokens": 650,
+      "generated_tokens": 49,
+      "stop_reason": "stop",
+      "seconds": 0.541,
+      "load_seconds": 0.003
+    },
+    {
+      "id": 16,
+      "source_tokens": 503,
+      "summary": "Hallward and Basil initially decline invitations to the theatre, with Basil choosing to remain with the portrait. Lord Henry then urges Dorian to stay with him, and Dorian reluctantly agrees, despite Hallward’s pleas to dine instead.",
+      "summary_tokens": 45,
+      "prompt_tokens": 648,
+      "generated_tokens": 46,
+      "stop_reason": "stop",
+      "seconds": 0.511,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 17,
+      "source_tokens": 220,
+      "summary": "Basil leaves, laying down his cup and requesting Dorian to visit soon. The painter, Harry, collapses in pain after the departure, clearly affected by Basil’s words.",
+      "summary_tokens": 34,
+      "prompt_tokens": 365,
+      "generated_tokens": 35,
+      "stop_reason": "stop",
+      "seconds": 0.395,
+      "load_seconds": 0.003
+    }
+  ],
+  "chunks_sha256": "1417aef5cd81cf65690557792b94d4a93e369b443c84c9d8b9d1312b457e3c7d"
+}

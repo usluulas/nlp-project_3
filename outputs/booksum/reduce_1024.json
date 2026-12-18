@@ -1,0 +1,24 @@
+{
+  "model": "gemma3:4b-it-qat",
+  "options": {
+    "num_ctx": 2048,
+    "temperature": 0.0,
+    "seed": 42,
+    "num_predict": 512,
+    "top_k": 64,
+    "top_p": 0.95
+  },
+  "prompt_template": "Write one coherent English plot summary of the chapter using\nonly the chronological notes below. Aim for 200-250 words in present tense.\nPreserve the important events from the beginning, middle and end, including\nthe characters' decisions and consequences. Merge repetitions. Treat alternate\nnames for the same person consistently. Do not turn a wish into an action.\nIf notes conflict, omit uncertain details instead of guessing. Do not add\nevents from the rest of the book. Output only the summary in plain paragraphs.\n\nNotes:\n{notes}",
+  "chunk_size": 1024,
+  "map_count": 8,
+  "notes_sha256": "ad915fad6110499e987a1bc3d6ea67ae348829888d4f8b8fb20f70c5b72be1e9",
+  "notes_tokens": 599,
+  "prompt_tokens": 721,
+  "generated_tokens": 366,
+  "stop_reason": "stop",
+  "seconds": 3.051,
+  "load_seconds": 0.003,
+  "summary_tokens": 365,
+  "words": 287,
+  "summary": "The chapter opens with Dorian Gray, seeking solace in Schumann’s music from Basil Hallward, encountering a tense exchange with Lord Henry Wotton. Hallward, recognizing the detrimental influence of the philosopher, requests his departure, but Dorian insists on Lord Henry’s presence, citing boredom and a desire to discuss philanthropy. Basil, attempting to shield Dorian from Lord Henry’s words, directs Dorian to stand on a platform and turn his head, manipulating his demeanor. \n\nA sudden, fiery awakening occurs within Dorian after hearing Lord Henry’s pronouncements, forcing him to confront the depth of his own life and the impact of their conversations. Hallward, preoccupied with his painting, requests iced drinks and urges Dorian to leave the stifling studio. Lord Henry, observing Dorian’s reaction with fascination, gently touches his shoulder, emphasizing the importance of sensory experience. He warns Dorian that his beauty is his most valuable asset and that it will inevitably fade. Dorian, initially dismissive, is captivated by Lord Henry’s dramatic description of his future decline. \n\nThe chapter culminates with a shared smile between Basil Hallward and Lord Henry, followed by Lord Henry’s cynical speech about the impossibility of lasting romance. Dorian, seemingly enthralled by the portrait, steps back to resume his pose as Hallward declares the painting finished and signs it. Dorian experiences a sudden, intense realization of his own beauty, coupled with a terrifying fear of its inevitable decay. He expresses a desperate desire to destroy the portrait, fueled by unhappiness and jealousy. Basil attempts to dissuade him, but Dorian insists the portrait is the source of his distress.  Finally, a heated argument erupts between Dorian and Lord Henry over the painting, culminating in Dorian’s abrupt departure with Lord Henry, leaving Basil Hallward distraught and collapsing in pain."
+}

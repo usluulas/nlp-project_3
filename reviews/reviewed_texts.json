@@ -1,0 +1,9 @@
+{
+  "document.txt": "b93e1b3aad5a80ef031e021cae3f619a8f8a7a05d38a9cbabfc6ad3491d38283",
+  "baseline_input.txt": "1b73fbf052f9b7c0af374c982c9eb700a84be982e020799010ee9cf10b133fd0",
+  "baseline_summary.txt": "d51230a9c24598e54901f8bca21f593d5e34f2d8ca7ad2f43726faadbe70905d",
+  "final_summary_512.txt": "1cb9ea99796efbdec3c5bfb3b49bb9cc2c8b198c963a0b5b5862ca57f71b5bb2",
+  "final_summary_1024.txt": "198161a0d7a5c03bf1aab355b2eaffd051765f0dfd94c1006ea4ce62ffd37598",
+  "map_512.json": "1644469f0595e90c72c4ff58eabe5a295de55e6f1e63485902f511e16fabf895",
+  "map_1024.json": "ad915fad6110499e987a1bc3d6ea67ae348829888d4f8b8fb20f70c5b72be1e9"
+}

@@ -1,0 +1,106 @@
+{
+  "model": "gemma3:4b-it-qat",
+  "options": {
+    "num_ctx": 2048,
+    "temperature": 0.0,
+    "seed": 42,
+    "num_predict": 160,
+    "top_k": 64,
+    "top_p": 0.95
+  },
+  "prompt_template": "Write a concise factual plot summary of this excerpt in English.\nUse two short sentences, at most 50 words. Output only the summary.\nFocus on the main change in the scene and how the characters respond.\nCheck who performs each action against the narrator's exact wording.\nKeep role labels such as \"the speaker\" or \"the painter\" when names are uncertain.\nDistinguish requests, wishes and threats from actions that actually happen.\nIf someone intervenes, say who stops whom. If this is a speech, state its main idea.\nUse only this excerpt. Do not infer motives, later events or identities.\n\nPassage:\n{text}",
+  "chunk_size": 1024,
+  "seconds": 6.725,
+  "combined_tokens": 599,
+  "summaries": [
+    {
+      "id": 1,
+      "source_tokens": 1021,
+      "summary": "Dorian Gray initially requests Schumann’s music from Basil Hallward, leading to a tense exchange with Lord Henry Wotton. Hallward then asks Lord Henry to leave, prompting Dorian to insist he stay, citing boredom and a desire to discuss philanthropy. Hallward ultimately pleads with Lord Henry to remain, emphasizing the tediousness of his work.",
+      "summary_tokens": 69,
+      "prompt_tokens": 1166,
+      "generated_tokens": 70,
+      "stop_reason": "stop",
+      "seconds": 0.786,
+      "load_seconds": 0.003
+    },
+    {
+      "id": 2,
+      "source_tokens": 987,
+      "summary": "The painter instructs Dorian to stand on the platform, attempting to shield him from Lord Henry’s influence. Dorian, displaying discontent, responds to Lord Henry with a gesture, and the painter then directs Dorian to turn his head, indicating a shift in Dorian’s demeanor.",
+      "summary_tokens": 54,
+      "prompt_tokens": 1132,
+      "generated_tokens": 55,
+      "stop_reason": "stop",
+      "seconds": 0.703,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 3,
+      "source_tokens": 1021,
+      "summary": "Dorian Gray experiences a sudden, fiery awakening after hearing Lord Henry’s words, realizing the depth of his own life and the influence of his conversations. Hallward, focused on his painting, continues to work, requesting iced drinks and urging Dorian to leave the stifling studio. Lord Henry, observing Dorian’s reaction with fascination, gently touches his shoulder, emphasizing the importance of sensory experience.",
+      "summary_tokens": 79,
+      "prompt_tokens": 1166,
+      "generated_tokens": 80,
+      "stop_reason": "stop",
+      "seconds": 0.902,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 4,
+      "source_tokens": 1022,
+      "summary": "Lord Henry urges Dorian Gray to seek shade and avoid sunburn, warning him that his beauty is his most valuable asset and that it will inevitably fade. Dorian initially dismisses the concern, but Lord Henry persists, dramatically describing Dorian’s future decline – wrinkles, ugliness, and the loss of his charm – if he continues to indulge in his current lifestyle. Dorian, captivated by Lord Henry’s words, remains seated, observing a bee and a flower with a detached, almost morbid interest.",
+      "summary_tokens": 98,
+      "prompt_tokens": 1167,
+      "generated_tokens": 99,
+      "stop_reason": "stop",
+      "seconds": 1.054,
+      "load_seconds": 0.003
+    },
+    {
+      "id": 5,
+      "source_tokens": 1020,
+      "summary": "The painter unexpectedly invited Dorian Gray and Lord Henry into his studio, prompting a shared smile between them. Lord Henry then delivered a cynical speech about the impossibility of lasting romance, suggesting their friendship be a fleeting “caprice.” Dorian, seemingly captivated by the portrait, stepped back to resume his pose while Hallward continued to paint, occasionally stepping back to observe. After a period, Hallward declared the portrait finished and signed it, prompting Lord Henry’s enthusiastic praise. Dorian, initially skeptical, was then overwhelmed by a sudden, intense realization of his own beauty, recognizing it for the first time and fearing its inevitable decay.",
+      "summary_tokens": 124,
+      "prompt_tokens": 1165,
+      "generated_tokens": 125,
+      "stop_reason": "stop",
+      "seconds": 1.277,
+      "load_seconds": 0.003
+    },
+    {
+      "id": 6,
+      "source_tokens": 994,
+      "summary": "Dorian Gray becomes increasingly distraught, expressing a desire to destroy his portrait due to its preservation of his youth while he ages. Hallward attempts to dissuade him, but Dorian insists the portrait is the source of his unhappiness and jealousy. The painter, Basil Hallward, coldly dismisses Dorian’s feelings and prepares to destroy the painting.",
+      "summary_tokens": 68,
+      "prompt_tokens": 1139,
+      "generated_tokens": 69,
+      "stop_reason": "stop",
+      "seconds": 0.79,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 7,
+      "source_tokens": 1023,
+      "summary": "Lord Henry and Dorian Gray are arguing over a painting, with Lord Henry insisting he wants it and Dorian vehemently objecting. The scene shifts to a tea party where Lord Henry proposes going to the theatre, while Hallward expresses his distaste for formal attire. Dorian then abruptly leaves with Lord Henry, ignoring Hallward’s plea to stay.",
+      "summary_tokens": 66,
+      "prompt_tokens": 1168,
+      "generated_tokens": 67,
+      "stop_reason": "stop",
+      "seconds": 0.794,
+      "load_seconds": 0.004
+    },
+    {
+      "id": 8,
+      "source_tokens": 131,
+      "summary": "Dorian abruptly refuses to fulfill Basil’s request, prompting Harry to remind him. Lord Henry then departs, leaving Basil distraught and collapsing onto a sofa in visible pain.",
+      "summary_tokens": 34,
+      "prompt_tokens": 276,
+      "generated_tokens": 35,
+      "stop_reason": "stop",
+      "seconds": 0.405,
+      "load_seconds": 0.004
+    }
+  ],
+  "chunks_sha256": "a456a2e3b29b675f03fa93c46f37bdd53a926bd21e2dc72cb9cb508a9f9dada1"
+}

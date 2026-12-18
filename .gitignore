@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+archive/
+dist/
+data/booksum_test.csv
+data/booksum/*.txt
+outputs/booksum/chunks_*.json
+outputs/booksum/baseline_input.txt
+outputs/booksum/pilot/
+runs/

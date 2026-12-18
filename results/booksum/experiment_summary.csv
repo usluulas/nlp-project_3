@@ -1,0 +1,4 @@
+method,input_tokens,chunks,calls,map_seconds,reduce_seconds,total_seconds,words,summary_tokens,rouge1,rouge2,rougeL,start,middle,end,facts,start_visible,middle_visible,end_visible,sentences,supported,contradicted,unsupported,origin_baseline,origin_map,origin_reduce,origin_mixed
+Truncated Baseline,1398,0,1,,,3.425,291,390,0.431818,0.094463,0.191558,3,0,0,3,3,0,0,15,8,4,3,7,0,0,0
+Map-Reduce 512,7219,17,18,8.762,3.925,12.687,362,470,0.448023,0.117474,0.207906,2,4,2,8,4,4,4,19,5,12,2,0,8,3,3
+Map-Reduce 1024,7219,8,9,6.725,3.051,9.776,287,365,0.429285,0.103506,0.236273,2,2,1,5,4,4,4,14,6,4,4,0,4,3,1
